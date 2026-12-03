@@ -1,0 +1,26 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ===== 碑帖数据目录（原始扫描图 + 分块结果，体积大，不入库）=====
+欧阳询_*/
+
+# ===== 第三方依赖（含嵌套 git 仓库与模型权重）=====
+third_party/
+
+# ===== 模型权重 =====
+*.pth
+*.ckpt
+*.onnx
+*.pt
+*.weights
+*.safetensors
+
+# ===== IDE / 系统文件 =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
